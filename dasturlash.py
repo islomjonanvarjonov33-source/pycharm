@@ -1,0 +1,1 @@
+print("domla qales zaxshimisiz")
