@@ -1,1 +1,1 @@
-print("domla qales zaxshimisiz")
+print("domla qales yaxshimisiz")
